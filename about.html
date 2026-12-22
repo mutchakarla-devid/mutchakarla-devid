@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0">
+    <title>Devid Mutchakarla | About Me - Electrical Designer & BIM Specialist</title>
+    
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts: Plus Jakarta Sans & Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: {
+                        sans: ['Plus Jakarta Sans', 'Inter', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        html, body {
+            margin: 0;
+            padding: 0;
+            width: 100%;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: #0f172a;
+            background: linear-gradient(125deg, #fce7f3 0%, #f3e8ff 25%, #dbeafe 60%, #cff4fc 100%);
+            background-attachment: fixed;
+            overflow-x: hidden;
+        }
+
+        .glass-panel {
+            background: rgba(255, 255, 255, 0.55);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+            border: 1px solid rgba(255, 255, 255, 0.7);
+        }
+
+        /* Circular Navigation Action Buttons */
+        .circle-btn-yellow {
+            background-color: #f59e0b;
+            color: #0f172a;
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .circle-btn-yellow:hover {
+            background-color: #d97706;
+            transform: translateY(-6px) scale(1.06);
+            box-shadow: 0 16px 25px -5px rgba(245, 158, 11, 0.45);
+        }
+
+        .circle-btn-red {
+            background-color: #ef4444;
+            color: #ffffff;
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .circle-btn-red:hover {
+            background-color: #dc2626;
+            transform: translateY(-6px) scale(1.06);
+            box-shadow: 0 16px 25px -5px rgba(239, 68, 68, 0.45);
+        }
+
+        .circle-btn-indigo {
+            background-color: #6366f1;
+            color: #ffffff;
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .circle-btn-indigo:hover {
+            background-color: #4f46e5;
+            transform: translateY(-6px) scale(1.06);
+            box-shadow: 0 16px 25px -5px rgba(99, 102, 241, 0.45);
+        }
+
+        .circle-btn-teal {
+            background-color: #2dd4bf;
+            color: #0f172a;
+            transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .circle-btn-teal:hover {
+            background-color: #14b8a6;
+            transform: translateY(-6px) scale(1.06);
+            box-shadow: 0 16px 25px -5px rgba(45, 212, 191, 0.45);
+        }
+
+        .touch-active:active {
+            transform: scale(0.95);
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-amber-300 selection:text-slate-900 py-6 px-4 sm:px-8 lg:px-12">
+
+    <!-- MAIN CONTENT AREA -->
+    <main class="max-w-5xl mx-auto space-y-12 sm:space-y-16">
+
+        <!-- 1. Page Header -->
+        <section class="text-left space-y-3 border-b border-white/60 pb-8">
+            <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-white/70 border border-white/90 text-xs font-bold uppercase tracking-wider text-amber-700 shadow-sm">
+                <span class="w-2 h-2 rounded-full bg-amber-500"></span>
+                Who I Am
+            </div>
+            <h1 class="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 tracking-tight">About Me</h1>
+            <p class="text-lg sm:text-xl font-bold text-amber-600">Electrical Design. BIM. Continuous Learning.</p>
+            <p class="text-base sm:text-lg text-slate-700 leading-relaxed max-w-3xl font-medium pt-1">
+                I’m an Electrical Designer and BIM Specialist focused on developing accurate, coordinated, and practical electrical solutions for building and infrastructure projects.
+            </p>
+        </section>
+
+        <!-- 2. My Professional Journey -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Career Evolution</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    From Technical Design to Electrical BIM
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-sm space-y-6 border border-white/80">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                    My career path hasn't been a static straight line—it has been a deliberate progression built on hands-on technical design and continuous adaptability. Beginning in technical drafting and CAD/GIS infrastructure mapping, I developed a strong foundation in spatial precision, client documentation standards, and multi-system data interpretation.
+                </p>
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                    Transitioning into electrical design, I specialized in 3D BIM modeling using Revit MEP. Over time, my role naturally expanded into multidisciplinary coordination across architectural, structural, and mechanical trades, resolving complex clashes before construction starts. Today, I am combining this extensive domain knowledge with BIM automation tools to build faster, smarter, and error-free digital engineering workflows.
+                </p>
+
+                <!-- Journey Roadmap Nodes -->
+                <div class="pt-4 border-t border-slate-200/80">
+                    <h3 class="text-xs font-bold uppercase tracking-wider text-slate-600 mb-4">Milestone Evolution Path</h3>
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-3 text-xs font-bold text-slate-800">
+                        <div class="p-3 bg-white/70 rounded-xl border border-white/90 text-center space-y-1">
+                            <span class="text-amber-600 block text-base"><i class="fas fa-drafting-compass"></i></span>
+                            <span>1. Technical CAD & GIS</span>
+                        </div>
+                        <div class="p-3 bg-white/70 rounded-xl border border-white/90 text-center space-y-1">
+                            <span class="text-rose-600 block text-base"><i class="fas fa-bolt"></i></span>
+                            <span>2. Electrical Design</span>
+                        </div>
+                        <div class="p-3 bg-white/70 rounded-xl border border-white/90 text-center space-y-1">
+                            <span class="text-teal-600 block text-base"><i class="fas fa-cubes"></i></span>
+                            <span>3. Revit MEP & BIM Coordination</span>
+                        </div>
+                        <div class="p-3 bg-white/70 rounded-xl border border-white/90 text-center space-y-1">
+                            <span class="text-indigo-600 block text-base"><i class="fas fa-code"></i></span>
+                            <span>4. BIM Automation</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. What I Do -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Core Focus</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    I Turn Design Requirements Into Practical BIM Solutions
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
+                <!-- Card 1 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/80 space-y-2 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-amber-100 text-amber-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fas fa-plug"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-base sm:text-lg">Electrical & Fire Alarm Design</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        I develop electrical layouts and documentation covering power distribution, lighting, fire alarm initiation/notification devices, equipment, conduit, cable tray, panel schedules, and related systems per project criteria.
+                    </p>
+                </div>
+
+                <!-- Card 2 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/80 space-y-2 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-rose-100 text-rose-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fas fa-cube"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-base sm:text-lg">BIM Modeling</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        I create and maintain coordinated 3D electrical models, custom parametric Revit families, and detailed construction documentation using Revit MEP.
+                    </p>
+                </div>
+
+                <!-- Card 3 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/80 space-y-2 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-teal-100 text-teal-700 flex items-center justify-center text-lg mb-3">
+                        <i class="fas fa-layer-group"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-base sm:text-lg">Coordination</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        I work closely with architectural, structural, and mechanical engineering disciplines to identify, communicate, and resolve spatial clash issues early.
+                    </p>
+                </div>
+
+                <!-- Card 4 -->
+                <div class="glass-panel p-6 rounded-2xl border border-white/80 space-y-2 hover:shadow-md transition-shadow">
+                    <div class="w-10 h-10 rounded-xl bg-indigo-100 text-indigo-600 flex items-center justify-center text-lg mb-3">
+                        <i class="fas fa-file-signature"></i>
+                    </div>
+                    <h3 class="font-extrabold text-slate-900 text-base sm:text-lg">Documentation</h3>
+                    <p class="text-xs sm:text-sm text-slate-600 leading-relaxed">
+                        I focus on producing accurate, consistent, NEC/NFPA compliant, and construction-ready deliverables, including shop drawings and as-built records.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. My Approach to BIM -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Working Philosophy</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    BIM Is More Than 3D Modeling
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-sm border border-white/80 space-y-6">
+                <blockquote class="text-base sm:text-lg font-bold italic text-slate-800 border-l-4 border-amber-500 pl-4 py-1">
+                    "For me, BIM is not simply about creating a 3D model. It is about understanding design intent, managing information, coordinating disciplines, maintaining accuracy, and delivering documentation that can actually support the project."
+                </blockquote>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 pt-2">
+                    <div class="space-y-1">
+                        <span class="text-xs font-black uppercase text-amber-600">01. Accuracy</span>
+                        <p class="text-xs text-slate-600 font-medium">Precision in calculations, parameter inputs, and drawing standards.</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-black uppercase text-rose-600">02. Coordination</span>
+                        <p class="text-xs text-slate-600 font-medium">Active inter-disciplinary problem-solving before field installation.</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-black uppercase text-teal-600">03. Efficiency</span>
+                        <p class="text-xs text-slate-600 font-medium">Standardized templates, family management, and smart workflows.</p>
+                    </div>
+                    <div class="space-y-1">
+                        <span class="text-xs font-black uppercase text-indigo-600">04. Improvement</span>
+                        <p class="text-xs text-slate-600 font-medium">Constantly evaluating software tools to refine productivity.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 5. Beyond Modeling — BIM Automation -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Future Direction</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    Exploring the Next Level of BIM
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-sm border border-white/80 space-y-4">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                    Recognizing that repetitive manual modeling tasks slow down delivery, I am actively expanding my capabilities from conventional BIM production toward computational design and automation tools.
+                </p>
+                <div class="p-4 bg-white/70 rounded-2xl border border-white/90 space-y-2">
+                    <div class="flex items-center gap-2 text-xs font-extrabold text-indigo-600 uppercase tracking-wider">
+                        <i class="fas fa-terminal"></i>
+                        <span>Current Learning Focus</span>
+                    </div>
+                    <p class="text-sm text-slate-800 font-semibold">
+                        I am currently expanding my knowledge of <strong class="text-slate-900">Dynamo, pyRevit, and Python</strong> to explore practical BIM automation, script development, and workflow optimization.
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 6. Training & Mentoring -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Leadership, Training & Mentorship</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    Sharing Knowledge, Developing People
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-sm border border-white/80 space-y-4">
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed">
+                    Having spent over 3 years onboarding and training new team members and interns, I believe that building strong engineering teams requires transparent knowledge-sharing. I mentor junior modelers on:
+                </p>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-3 pt-1">
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> Revit MEP Workflows
+                    </div>
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> Electrical & FA Standards
+                    </div>
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> BIM Best Practices
+                    </div>
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> Quality Control Procedures
+                    </div>
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> Project Documentation
+                    </div>
+                    <div class="p-3 bg-white/60 rounded-xl text-xs font-bold text-slate-800 flex items-center gap-2">
+                        <i class="fas fa-check text-teal-500"></i> Inter-disciplinary Coordination
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 7. What I Value -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Core Values</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    My Professional Principles
+                </h2>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+                <div class="glass-panel p-5 rounded-2xl border border-white/80 space-y-2">
+                    <span class="text-xl text-amber-500"><i class="fas fa-bullseye"></i></span>
+                    <h3 class="font-extrabold text-slate-900 text-sm">Accuracy</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">I believe good engineering starts with meticulous attention to detail.</p>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl border border-white/80 space-y-2">
+                    <span class="text-xl text-rose-500"><i class="fas fa-handshake"></i></span>
+                    <h3 class="font-extrabold text-slate-900 text-sm">Coordination</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">Good design works best when disciplines collaborate seamlessly.</p>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl border border-white/80 space-y-2">
+                    <span class="text-xl text-teal-500"><i class="fas fa-tachometer-alt"></i></span>
+                    <h3 class="font-extrabold text-slate-900 text-sm">Efficiency</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">I continuously look for better ways to optimize repetitive tasks.</p>
+                </div>
+
+                <div class="glass-panel p-5 rounded-2xl border border-white/80 space-y-2">
+                    <span class="text-xl text-indigo-500"><i class="fas fa-brain"></i></span>
+                    <h3 class="font-extrabold text-slate-900 text-sm">Learning</h3>
+                    <p class="text-xs text-slate-600 leading-relaxed">I actively develop my technical knowledge and software mastery.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 8. Current Professional Focus -->
+        <section class="space-y-6">
+            <div class="space-y-2">
+                <span class="text-xs font-extrabold uppercase tracking-widest text-slate-500">Long-term Vision</span>
+                <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-900 tracking-tight">
+                    Where I'm Heading
+                </h2>
+            </div>
+
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-sm border border-white/80 space-y-6 text-center">
+                <!-- Visual Pipeline -->
+                <div class="flex flex-wrap items-center justify-center gap-2 text-xs font-extrabold text-slate-800">
+                    <span class="px-3 py-1.5 bg-white/80 rounded-lg border border-slate-200">Electrical Design</span>
+                    <i class="fas fa-arrow-right text-slate-400 text-xs"></i>
+                    <span class="px-3 py-1.5 bg-white/80 rounded-lg border border-slate-200">BIM & Revit MEP</span>
+                    <i class="fas fa-arrow-right text-slate-400 text-xs"></i>
+                    <span class="px-3 py-1.5 bg-white/80 rounded-lg border border-slate-200">BIM Coordination</span>
+                    <i class="fas fa-arrow-right text-slate-400 text-xs"></i>
+                    <span class="px-3 py-1.5 bg-white/80 rounded-lg border border-slate-200">Automation</span>
+                    <i class="fas fa-arrow-right text-slate-400 text-xs"></i>
+                    <span class="px-3 py-1.5 bg-amber-500 text-slate-900 rounded-lg shadow-sm">AI + Digital Engineering</span>
+                </div>
+
+                <p class="text-sm sm:text-base text-slate-700 leading-relaxed max-w-2xl mx-auto font-medium">
+                    My long-term goal is to combine core electrical engineering knowledge, BIM expertise, automation, and emerging technologies to create highly efficient, error-free digital engineering workflows.
+                </p>
+            </div>
+        </section>
+
+        <!-- 9. Personal Side -->
+        <section class="glass-panel p-6 rounded-2xl border border-white/80 space-y-2">
+            <h3 class="text-xs font-bold uppercase tracking-wider text-slate-500">Outside the Project</h3>
+            <p class="text-xs sm:text-sm text-slate-700 leading-relaxed font-normal">
+                Beyond electrical engineering and BIM modeling, I enjoy learning about emerging technologies, exploring new digital tools, creating educational content, and continuously developing new skills.
+            </p>
+        </section>
+
+        <!-- 10. Explore My Work & Quick Navigation -->
+        <section class="space-y-8 pt-2">
+            <!-- Explore My Work Buttons -->
+            <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-lg border border-white/80 text-center space-y-4">
+                <h3 class="text-xl sm:text-2xl font-black text-slate-900">Want to Explore My Work?</h3>
+                <div class="flex flex-wrap items-center justify-center gap-3 pt-2">
+                    <a href="https://sites.google.com/view/devidmutchakarla/experience" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-slate-900 text-white hover:bg-slate-800 text-xs sm:text-sm font-bold transition-all shadow-md active:scale-95 no-underline">
+    <span>View My Experience</span>
+    <i class="fas fa-arrow-right text-xs"></i>
+</a>
+<a href="https://sites.google.com/view/devidmutchakarla/projects" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-white/80 text-slate-900 border border-slate-300 hover:bg-white text-xs sm:text-sm font-bold transition-all active:scale-95 no-underline">
+    <span>View Projects</span>
+    <i class="fas fa-briefcase text-xs"></i>
+</a>
+<a href="https://sites.google.com/view/devidmutchakarla/contact" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-amber-500 text-slate-900 hover:bg-amber-600 text-xs sm:text-sm font-bold transition-all active:scale-95 no-underline">
+    <span>Get in Touch</span>
+    <i class="fas fa-envelope text-xs"></i>
+</a>
+                </div>
+            </div>
+
+            <!-- Signature Quick Navigation Panel -->
+            <!-- Signature Quick Navigation Panel -->
+<section class="pt-6">
+    <div class="glass-panel p-6 sm:p-8 rounded-3xl shadow-lg border border-white/80 text-center space-y-4">
+        <h3 class="text-xs sm:text-sm font-extrabold uppercase tracking-widest text-slate-600">Quick Navigation</h3>
+        <div class="flex flex-wrap items-center justify-center gap-4 sm:gap-8 pt-1">
+            <a href="index.html" target="_blank" rel="noopener noreferrer" class="circle-btn-yellow touch-active w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full flex items-center justify-center font-bold text-xs sm:text-sm shadow-lg text-center p-2 no-underline shrink-0">
+                About Me
+            </a>
+            <a href="https://sites.google.com/view/devidmutchakarla/experience" target="_blank" rel="noopener noreferrer" class="circle-btn-red touch-active w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full flex items-center justify-center font-bold text-xs sm:text-sm shadow-lg text-center p-2 no-underline shrink-0">
+                Experience
+            </a>
+            <a href="https://sites.google.com/view/devidmutchakarla/projects" target="_blank" rel="noopener noreferrer" class="circle-btn-indigo touch-active w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full flex items-center justify-center font-bold text-xs sm:text-sm shadow-lg text-center p-2 no-underline shrink-0">
+                Projects
+            </a>
+            <a href="https://sites.google.com/view/devidmutchakarla/contact" target="_blank" rel="noopener noreferrer" class="circle-btn-teal touch-active w-24 h-24 sm:w-28 sm:h-28 lg:w-32 lg:h-32 rounded-full flex items-center justify-center font-bold text-xs sm:text-sm shadow-lg text-center p-2 no-underline shrink-0">
+                Contact
+            </a>
+        </div>
+    </div>
+</section>
+        </section>
+
+    </main>
+
+    <!-- Footer Bar -->
+    <footer class="max-w-5xl mx-auto mt-12 pt-6 pb-2 border-t border-slate-900/10 text-xs text-slate-700">
+        <div class="flex flex-col md:flex-row items-center justify-between gap-4">
+            <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6 text-center sm:text-left">
+                <div>
+                    <span class="block text-[10px] font-bold uppercase text-slate-500">Phone</span>
+                    <a href="tel:+918688939570" target="_top" class="font-bold text-slate-900 hover:text-amber-600 transition-colors">+91 86889 39570</a>
+                </div>
+                <div>
+                    <span class="block text-[10px] font-bold uppercase text-slate-500">Email</span>
+                    <a href="mailto:mutchakarla.devid@gmail.com" target="_top" class="font-bold text-slate-900 hover:text-amber-600 transition-colors break-all sm:break-normal">mutchakarla.devid@gmail.com</a>
+                </div>
+            </div>
+
+            <div class="flex items-center gap-3 my-1 md:my-0">
+                <span class="font-medium">Follow Me on:</span>
+                <a href="https://www.linkedin.com/in/mutchakarla-devid" target="_blank" rel="noopener noreferrer" class="w-8 h-8 rounded-full bg-slate-900 text-white flex items-center justify-center hover:bg-amber-500 hover:text-slate-900 transition-colors" aria-label="LinkedIn Profile">
+                    <i class="fab fa-linkedin-in text-xs"></i>
+                </a>
+            </div>
+
+            <div class="text-center md:text-right text-slate-600 font-medium">
+                &copy; 2026 By Devid Mutchakarla
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
