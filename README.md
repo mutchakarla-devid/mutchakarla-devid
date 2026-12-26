@@ -1,5 +1,8 @@
 ## Hi there 👋
 
+Electrical Designer and BIM Specialist with 7+ years of specialized experience in electrical design, Revit MEP, BIM modeling, coordination, and construction documentation for building and infrastructure projects.
+
+
 <!--
 **mutchakarla-devid/mutchakarla-devid** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
