@@ -1,6 +1,6 @@
 ## Hi there 👋
 
-Electrical Designer and BIM Specialist with 7+ years of specialized experience in electrical design, Revit MEP, BIM modeling, coordination, and construction documentation for building and infrastructure projects.
+I am Devid, Electrical Designer and BIM Specialist with 7+ years of specialized experience in electrical design, Revit MEP, BIM modeling, coordination, and construction documentation for building and infrastructure projects.
 
 
 <!--
